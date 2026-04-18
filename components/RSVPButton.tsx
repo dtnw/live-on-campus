@@ -67,7 +67,7 @@ export default function RSVPButton({ eventId, rsvpCount, capacity }: RSVPButtonP
     <button
       onClick={handleRSVP}
       disabled={isPending}
-      className="bg-indigo-600 hover:bg-indigo-700 active:scale-95 text-white px-6 py-3 rounded-xl font-semibold transition-all duration-150 flex items-center gap-2 disabled:opacity-70"
+      className="bg-yellow-400 hover:bg-yellow-300 active:scale-95 text-gray-900 px-6 py-3 rounded-xl font-bold transition-all duration-150 flex items-center gap-2 disabled:opacity-70"
     >
       {isPending ? (
         <>

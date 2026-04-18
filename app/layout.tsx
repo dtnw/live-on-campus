@@ -14,18 +14,21 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body className={`${inter.className} bg-gray-50 min-h-screen flex flex-col`}>
-        <header className="bg-indigo-700 text-white shadow-md sticky top-0 z-20">
+        <header className="bg-cyan-400 shadow-sm sticky top-0 z-20">
           <div className="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
-            <Link href="/" className="text-xl font-bold tracking-tight hover:text-indigo-200 transition-colors">
+            <Link href="/" className="text-xl font-extrabold tracking-tight text-white hover:text-cyan-100 transition-colors">
               🎓 Live on Campus
             </Link>
-            <nav className="flex items-center gap-4 text-sm">
-              <Link href="/" className="hover:text-indigo-200 transition-colors hidden sm:block">
+            <nav className="flex items-center gap-5 text-sm">
+              <Link href="/" className="font-medium text-white hover:text-cyan-100 transition-colors hidden sm:block">
                 Events
+              </Link>
+              <Link href="/admin" className="font-medium text-white hover:text-cyan-100 transition-colors hidden sm:block">
+                Organisers
               </Link>
               <Link
                 href="/admin"
-                className="bg-white text-indigo-700 px-3 py-1.5 rounded-full font-semibold hover:bg-indigo-50 transition-colors text-sm"
+                className="bg-yellow-400 text-gray-900 px-4 py-1.5 rounded-full font-bold hover:bg-yellow-300 transition-colors text-sm"
               >
                 + Add Event
               </Link>

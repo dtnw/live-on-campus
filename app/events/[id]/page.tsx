@@ -62,7 +62,7 @@ export default async function EventDetailPage({ params }: { params: { id: string
       </Link>
 
       <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-        <div className="bg-gradient-to-br from-indigo-100 to-purple-100 p-12 text-center relative">
+        <div className="bg-cyan-100 p-12 text-center relative">
           <span className="text-8xl">{event.imageEmoji}</span>
           {isToday && (
             <span className="absolute top-4 right-4 bg-red-500 text-white text-sm font-bold px-3 py-1 rounded-full animate-pulse">
@@ -95,7 +95,7 @@ export default async function EventDetailPage({ params }: { params: { id: string
             ))}
           </div>
 
-          <h1 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">{event.title}</h1>
+          <h1 className="text-2xl md:text-3xl font-extrabold text-cyan-600 mb-6">{event.title}</h1>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6 p-4 bg-gray-50 rounded-xl text-sm">
             <div>

@@ -30,13 +30,13 @@ export default function EventList({ events, today }: EventListProps) {
 
   return (
     <div>
-      <div className="sticky top-[56px] z-10 bg-gray-50/95 backdrop-blur-sm border-b border-gray-200">
+      <div className="sticky top-[56px] z-10 bg-white/95 backdrop-blur-sm border-b border-gray-100 shadow-sm">
         <div className="max-w-5xl mx-auto px-4 py-3">
           <FilterBar activeFilters={activeFilters} onFilterChange={setActiveFilters} />
         </div>
       </div>
 
-      <div className="max-w-5xl mx-auto px-4 py-6 pb-10">
+      <div className="max-w-5xl mx-auto px-4 py-8 pb-14 bg-gray-50 min-h-[60vh]">
         {filteredEvents.length === 0 ? (
           <div className="text-center py-20">
             <p className="text-5xl mb-3">🔍</p>

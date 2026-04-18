@@ -40,7 +40,7 @@ export default function AdminPage({ searchParams }: { searchParams: { success?: 
       </Link>
 
       <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 md:p-8">
-        <h1 className="text-2xl font-bold text-gray-900 mb-1">Add an Event</h1>
+        <h1 className="text-2xl font-extrabold text-cyan-500 mb-1">Add an Event</h1>
         <p className="text-gray-500 text-sm mb-6">
           Fill in the details below to publish your event to the campus feed.
         </p>
@@ -204,7 +204,7 @@ export default function AdminPage({ searchParams }: { searchParams: { success?: 
 
           <button
             type="submit"
-            className="w-full bg-indigo-600 hover:bg-indigo-700 active:scale-[0.99] text-white font-semibold py-3 rounded-xl transition-all duration-150 text-sm"
+            className="w-full bg-yellow-400 hover:bg-yellow-300 active:scale-[0.99] text-gray-900 font-bold py-3 rounded-xl transition-all duration-150 text-sm"
           >
             Publish Event →
           </button>
